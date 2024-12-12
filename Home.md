@@ -1,24 +1,38 @@
 # Welcome to the UNIHIKER examples wiki!
 
 ## Python Coding Examples
+### Basic examples
 
-  |   |   |   |  
--- | -- | -- | -- | --
-1. Hello, Unihiker | 2. System Time | 3. Starry Sky | 4. Emoticon Master | 5. Interactive Button Screen
-6. Draw a Clock | 7. QR Code Display | 8. Draw a Hexagon | 9. Color Picker | 10. Draw the Olympic Rings
-11. Where is the Mouse | 12. Switch Albums with Keyboard | 13. Recoder | 14. Music Player | 15. LED Flashing
-16. Button Light | 17. Luminosity Detector | 18. Digital Piano | 19. Noise Monitor | 20. Pedometer
+| Name | Description |
+|------|-------------|
+| Hello, Unihiker |   |
+| System Time |   |
+| Starry Sky |   |
+| Emoticon Master |   |
+| Interactive Button Screen |   |
+| Draw a Clock |   |
+| QR Code Display |   |
+| Draw a Hexagon |   |
+| Color Picker |   |
+| Draw the Olympic Rings |   |
+| Where is the Mouse |   |
+| Switch Albums with Keyboard |   |
+| Recorder |   |
+| Music Player |   |
+| LED Flashing |   |
+| Button Light |   |
+| Luminosity Detector |   |
+| Digital Piano |   |
+| Noise Monitor |   |
+| Pedometer |   |
 
-</div></div>Python Coding Examples[¶](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/#python-coding-examples)
-Basic Examples:[¶](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/#basic-examples)
-				
-[1. Hello, Unihiker](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_hellounihiker/) 	[2. System Time](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_system_time/) 	[3. Starry Sky](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_starry_sky/) 	[4. Emoticon Master](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_emoticon_master/) 	[5. Interactive Button Screen](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_interactive_button_screen/)
-[6. Draw a Clock](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_draw_your_own_clock/) 	[7. QR Code Display](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_qr_code_display/) 	[8. Draw a Hexagon](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_draw_a_hexagon/) 	[9. Color Picker](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_color_picker/) 	[10. Draw the Olympic Rings](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_draw_the_olympic_rings/)
-[11. Where is the Mouse](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_where_is_the_mouse/) 	[12. Switch Albums with Keyboard](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_switch_albums_with_keyboard/) 	[13. Recoder](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_recoder/) 	[14. Music Player](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_music_player/) 	[15. LED Flashing](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_led_flashing/)
-[16. Button Light](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_button_lights/) 	[17. Luminosity Detector](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_luminosity_detector/) 	[18. Digital Piano](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_digital_piano/) 	[19. Noise Monitor](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_noise_monitor/) 	[20. Pedometer](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/BasicExamples/examples_py_pedometer/)
-Intermediate Examples:[¶](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/#intermediate-examples)
-			
-[1. Blinking LED](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/1_Blinking_LED/) 	[2. Colourful Light Strip](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/2_Colourful_Light_Strip/) 	[3. Smart Home Temperature and Humidity Monitor](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/3_Smart_home_temperature_and_humidity_Monitor/) 	[4. RGB LED Color Palette](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/4_RGB_LED_Color_Palette/)
+### Intermediate examples
+
+| Name | Description |
+| Blinking LED |   |
+| Colourful Light Strip |   |
+| Smart Home Temperature and Humidity Monitor |   |
+| RGB LED Color Palette](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/4_RGB_LED_Color_Palette/)
 [5. Plant Moisture Monitoring](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/5_Plant_Moisture_Monitoring/) 	[6. Ultrasonic Distance Meter](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/6_Ultrasonic_Range_Finder/) 	[7. Servo Motor Control](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/7_Servo_Motor_Control/) 	[8.Bluetooth(with UNIHIKER)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/8_Bluetooth_Unihiker2Unihiker/)
 [9.Bluetooth(with BLELink)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/9_Bluetooth_Unihiker2BLELink/) 	[10.Bluetooth(with APP)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/10_Bluetooth_Unihiker2BLEAPP/) 		
 Advance Examples:[¶](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/#advance-examples)
