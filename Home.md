@@ -6,7 +6,7 @@
 sudo apt-get update
 sudo apt-get install libsdl2-dev libsdl2-image-dev libsdl2-mixer-dev libsdl2-ttf-dev libfreetype6-dev libportmidi-dev libjpeg-dev build-essential python3-setuptools python3-dev python3-numpy python3-pip python3-virtualenv cython3
 ```
-### PyGame
+### [PyGame](https://www.pygame.org/wiki/CompileUbuntu?parent=#Python%203.x%20into%20virtual%20environment)
 For information only, **do not use** without instructions from accompanying documentation!
 #### Python 3.x
 ```
