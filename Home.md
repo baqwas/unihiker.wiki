@@ -32,11 +32,21 @@
 | Blinking LED |   |
 | Colourful Light Strip |   |
 | Smart Home Temperature and Humidity Monitor |   |
-| RGB LED Color Palette](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/4_RGB_LED_Color_Palette/)
-[5. Plant Moisture Monitoring](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/5_Plant_Moisture_Monitoring/) 	[6. Ultrasonic Distance Meter](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/6_Ultrasonic_Range_Finder/) 	[7. Servo Motor Control](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/7_Servo_Motor_Control/) 	[8.Bluetooth(with UNIHIKER)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/8_Bluetooth_Unihiker2Unihiker/)
-[9.Bluetooth(with BLELink)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/9_Bluetooth_Unihiker2BLELink/) 	[10.Bluetooth(with APP)](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/IntermediateExamples/10_Bluetooth_Unihiker2BLEAPP/) 		
-Advance Examples:[¶](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/#advance-examples)
-			
-[1. AI Voice Light](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/1_AI_Voice_Controlled_Lights/) 	[2. Speech Synthesis Assistant](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/2_Speech_Synthesis_Assistant/) 	[3. DIY Camera](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/3_DIY_Camera/) 	[4. Smart Home Monitoring](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/4_Smart_Home_Monitoring/)
-	[6. Color-Following Car](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/6_Color_Following_Car/) 		
-	[10. IoT Smart Home](https://www.unihiker.com/wiki/Examples/PythonCodingExamples/AdvanceExamples/10_IoT_Smart_Home/)
+| RGB LED Color Palette |   |
+| Plant Moisture Monitor |   |
+| Ultrasonic Distance Meter |   |
+| Servo Motor Control |   |
+| Bluetooth - UNIHIKER |   |
+| Bluetooth - BLELink |   |
+| Bluetooth - APP |   |
+
+### Advanced Examples
+
+| Name | Description |
+| AI Voice Light |   |
+| Speech Synthesis Assistant |   |
+| DIY Camera |   |
+| Smart Home Monitoring |   |
+| Wheeled Robot Color Tracking |   |
+| IoT Smart Home |   |
+| YOLO |   |
