@@ -29,6 +29,7 @@
 ### Intermediate examples
 
 | Name | Description |
+|------|-------------|
 | Blinking LED |   |
 | Colourful Light Strip |   |
 | Smart Home Temperature and Humidity Monitor |   |
@@ -43,6 +44,7 @@
 ### Advanced Examples
 
 | Name | Description |
+|------|-------------|
 | AI Voice Light |   |
 | Speech Synthesis Assistant |   |
 | DIY Camera |   |
